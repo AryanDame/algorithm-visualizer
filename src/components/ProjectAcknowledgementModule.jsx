@@ -26,7 +26,7 @@ function ProjectAcknowledgementModule() {
       <div className="project-ack-head">
         <div>
           <p className="project-ack-label">Acknowledgement</p>
-          <h2>Artificial Business Intelligence Project</h2>
+          <h2>Artificial Intelligence in Business Information Solutions</h2>
         </div>
         <span className="project-ack-tag">Removable Module</span>
       </div>
@@ -76,10 +76,10 @@ function ProjectAcknowledgementModule() {
 
         <div className="project-ack-copy-area">
           <p className="project-ack-lead">
-            Welcome Prof. Dr. Igor Perko and my batchmates from the University
+            Welcome Prof. Dr. Samo Bobek and my batchmates from the University
             of Maribor. This website was designed as a project for the subject
-            Artificial Business Intelligence to test the capabilities of GitHub
-            Copilot.
+            Artificial Intelligence in Business Information Solutions to test
+            the capabilities of GitHub Copilot.
           </p>
 
           <p className="project-ack-copy">
